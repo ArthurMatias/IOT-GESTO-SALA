@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Dados/modelos gerados localmente (descomente se NÃO quiser versioná-los)
+# dados/*.csv
+# modelos/*.pkl
+
+# IDEs / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
